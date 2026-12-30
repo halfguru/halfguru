@@ -59,7 +59,9 @@ jobs:
           ACCESS_TOKEN: ${{ secrets.ACCESS_TOKEN }}
         run: cargo run --release --locked
 
-      - name: Commit Updated Files
+      - name: Open PR with Updated SVGs
+        env:
+          GH_TOKEN: ${{ secrets.PAT_TOKEN }}
         run: |
           git add dark_mode.svg light_mode.svg
           if git diff --cached --quiet; then
@@ -68,8 +70,20 @@ jobs:
           fi
           git config user.email "github-actions-bot@github.com"
           git config user.name "halfguru/GitHub-Actions-Bot"
-          git commit -m "Updated profile SVGs"
-          git push
+          branch="automation/update-svgs"
+          git checkout -B "$branch"
+          git commit -m "Update profile SVGs"
+          git push --force origin "$branch"
+          if gh pr list --head "$branch" --base main --state open --json number --jq '.[0].number' | grep -q .; then
+            echo "Existing PR for $branch updated"
+          else
+            gh pr create \
+              --base main \
+              --head "$branch" \
+              --title "Update profile SVGs" \
+              --body "Automated update of the generated profile cards from the latest GitHub stats."
+          fi
+          gh pr merge "$branch" --auto --squash --delete-branch
 
   test:
     name: cargo test
