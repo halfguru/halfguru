@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1140px" height="560px" role="img" aria-labelledby="title desc" font-family="Consolas, 'Courier New', monospace" font-size="16px">
+<title id="title">simon@ho — GitHub stats</title>
+<desc id="desc">Terminal-style GitHub profile stats card showing repositories, stars, commits, followers and line changes.</desc>
+<style>
+.key      { fill: #b35c00; }
+.value    { fill: #7a5d00; }
+.cc       { fill: #5c6773; }
+.addColor { fill: #2f7d5a; }
+.delColor { fill: #cf222e; }
+</style>
+<rect width="1140px" height="560px" fill="#fcfcfc" rx="15"/>
+<text fill="#1f2430" xml:space="preserve">
+<tspan x="15" y="30">                           </tspan><tspan fill="#5b7a1f">...........</tspan>
+<tspan x="15" y="50">                         </tspan><tspan fill="#5b7a1f">.....&apos;&apos;&apos;..</tspan><tspan> </tspan><tspan fill="#5b7a1f">....</tspan>
+<tspan x="15" y="70">                      </tspan><tspan fill="#5b7a1f">...</tspan><tspan> </tspan><tspan fill="#5b7a1f">.&apos;......</tspan><tspan>     </tspan><tspan fill="#5b7a1f">.</tspan>
+<tspan x="15" y="90">                      </tspan><tspan fill="#5b7a1f">.</tspan><tspan>   </tspan><tspan fill="#5b7a1f">..;,&apos;&apos;.</tspan><tspan>   </tspan><tspan fill="#5b7a1f">......</tspan>
+<tspan x="15" y="110">                     </tspan><tspan fill="#5b7a1f">.</tspan><tspan>    </tspan><tspan fill="#5b7a1f">...&apos;&apos;.....&apos;,&apos;..</tspan>
+<tspan x="15" y="130">                     </tspan><tspan fill="#5b7a1f">.</tspan><tspan>    </tspan><tspan fill="#5b7a1f">.,::</tspan><tspan fill="#7a5d00">coxxxdk</tspan><tspan fill="#b35c00">O</tspan><tspan fill="#7a5d00">d</tspan><tspan fill="#5b7a1f">&apos;.</tspan>
+<tspan x="15" y="150">                      </tspan><tspan fill="#5b7a1f">.</tspan><tspan>  </tspan><tspan fill="#5b7a1f">.,</tspan><tspan>l</tspan><tspan fill="#7a5d00">d</tspan><tspan fill="#b35c00">OKXXXXK000</tspan><tspan fill="#7a5d00">kc</tspan><tspan fill="#5b7a1f">,</tspan>
+<tspan x="15" y="170">                      </tspan><tspan fill="#5b7a1f">..&apos;;</tspan><tspan fill="#7a5d00">ox</tspan><tspan fill="#b35c00">O0KXXXXKOOOO</tspan><tspan fill="#7a5d00">d</tspan><tspan fill="#5b7a1f">:</tspan>
+<tspan x="15" y="190">                      </tspan><tspan fill="#5b7a1f">,</tspan><tspan fill="#7a5d00">c</tspan><tspan fill="#5b7a1f">;,:;;</tspan><tspan>l</tspan><tspan fill="#7a5d00">x</tspan><tspan fill="#b35c00">O0</tspan><tspan fill="#7a5d00">kdc</tspan><tspan>l</tspan><tspan fill="#7a5d00">dx</tspan><tspan fill="#b35c00">OO</tspan><tspan fill="#7a5d00">cc</tspan>
+<tspan x="15" y="210">                     </tspan><tspan fill="#5b7a1f">&apos;:</tspan><tspan fill="#7a5d00">ooc</tspan><tspan>ll</tspan><tspan fill="#7a5d00">xxx</tspan><tspan fill="#b35c00">KX0</tspan><tspan fill="#7a5d00">xodkx</tspan><tspan fill="#b35c00">00</tspan><tspan fill="#7a5d00">x</tspan><tspan fill="#b35c00">O</tspan>
+<tspan x="15" y="230">                    </tspan><tspan fill="#5b7a1f">&apos;:</tspan><tspan fill="#7a5d00">ok</tspan><tspan fill="#b35c00">0KKK0OXNXXXXXX0000</tspan>
+<tspan x="15" y="250">                    </tspan><tspan fill="#5b7a1f">.::</tspan><tspan fill="#7a5d00">o</tspan><tspan fill="#b35c00">0KK</tspan><tspan fill="#7a5d00">kkx</tspan><tspan fill="#b35c00">KXK0OKKKO</tspan><tspan fill="#7a5d00">k</tspan><tspan fill="#b35c00">0</tspan><tspan fill="#7a5d00">c</tspan>
+<tspan x="15" y="270">                       </tspan><tspan fill="#5b7a1f">,;</tspan><tspan fill="#7a5d00">cxkdc</tspan><tspan fill="#5b7a1f">:</tspan><tspan>l</tspan><tspan fill="#7a5d00">dx</tspan><tspan fill="#b35c00">O0</tspan><tspan fill="#7a5d00">x</tspan><tspan fill="#b35c00">O</tspan><tspan fill="#7a5d00">kkc</tspan>
+<tspan x="15" y="290">                       </tspan><tspan fill="#5b7a1f">;;</tspan><tspan fill="#7a5d00">do</tspan><tspan fill="#5b7a1f">,:</tspan><tspan>l</tspan><tspan fill="#7a5d00">dkd</tspan><tspan>l</tspan><tspan fill="#7a5d00">dx</tspan><tspan fill="#b35c00">O</tspan><tspan fill="#7a5d00">ko</tspan>
+<tspan x="15" y="310">                        </tspan><tspan fill="#7a5d00">c</tspan><tspan fill="#5b7a1f">;</tspan><tspan fill="#7a5d00">cko</tspan><tspan>l</tspan><tspan fill="#7a5d00">xk</tspan><tspan fill="#b35c00">OOO0O</tspan><tspan fill="#7a5d00">kdk</tspan><tspan fill="#5b7a1f">&apos;</tspan>
+<tspan x="15" y="330">                   </tspan><tspan fill="#5b7a1f">..,:</tspan><tspan fill="#7a5d00">cc</tspan><tspan fill="#5b7a1f">&apos;:</tspan><tspan fill="#7a5d00">oodk</tspan><tspan fill="#b35c00">O000</tspan><tspan fill="#7a5d00">xod</tspan><tspan fill="#b35c00">N0O</tspan><tspan fill="#7a5d00">o</tspan><tspan fill="#5b7a1f">;.</tspan>
+<tspan x="15" y="350">                </tspan><tspan fill="#5b7a1f">&apos;:</tspan><tspan fill="#7a5d00">do</tspan><tspan fill="#5b7a1f">::;;</tspan><tspan>l</tspan><tspan fill="#b35c00">0</tspan><tspan fill="#5b7a1f">;.,:</tspan><tspan>l</tspan><tspan fill="#7a5d00">dxxdoox</tspan><tspan fill="#b35c00">NWK0K000</tspan><tspan fill="#7a5d00">xc</tspan><tspan fill="#5b7a1f">.</tspan>
+<tspan x="15" y="370">          </tspan><tspan fill="#5b7a1f">..;</tspan><tspan>l</tspan><tspan fill="#7a5d00">k</tspan><tspan fill="#b35c00">0000</tspan><tspan fill="#7a5d00">kkd</tspan><tspan>l</tspan><tspan fill="#7a5d00">c</tspan><tspan>l</tspan><tspan fill="#b35c00">KK</tspan><tspan fill="#7a5d00">d</tspan><tspan fill="#5b7a1f">;&apos;&apos;,:</tspan><tspan fill="#7a5d00">c</tspan><tspan>l</tspan><tspan fill="#7a5d00">d</tspan><tspan fill="#b35c00">KWWNK0KK000000</tspan><tspan fill="#7a5d00">d</tspan><tspan fill="#5b7a1f">:&apos;.</tspan>
+<tspan x="15" y="390">    </tspan><tspan fill="#5b7a1f">&apos;</tspan><tspan fill="#7a5d00">cd</tspan><tspan fill="#b35c00">OOOO000KK0O000OO</tspan><tspan fill="#7a5d00">d</tspan><tspan fill="#b35c00">KXXX</tspan><tspan fill="#7a5d00">xc</tspan><tspan>l</tspan><tspan fill="#7a5d00">d</tspan><tspan fill="#b35c00">OXWWWWNKKKK0O0000KKK000O</tspan><tspan fill="#7a5d00">dc</tspan><tspan fill="#5b7a1f">.</tspan>
+<tspan x="15" y="410">    </tspan><tspan fill="#7a5d00">c</tspan><tspan fill="#b35c00">OOO0000KKKKK0</tspan><tspan fill="#7a5d00">x</tspan><tspan>l</tspan><tspan fill="#b35c00">O000KNX</tspan><tspan fill="#7a5d00">k</tspan><tspan fill="#5b7a1f">&apos;..&apos;,</tspan><tspan fill="#7a5d00">ck</tspan><tspan fill="#b35c00">WWWWKKKKK0KKKK0KKKK000K0O</tspan>
+<tspan x="15" y="430">   </tspan><tspan fill="#7a5d00">d</tspan><tspan fill="#b35c00">000000KKKKK00000000KX0K</tspan><tspan fill="#7a5d00">o</tspan><tspan fill="#5b7a1f">..,,</tspan><tspan>l</tspan><tspan fill="#b35c00">O0KNWOKKKKKKK0K00KKKKKKKO0</tspan><tspan fill="#5b7a1f">,</tspan>
+<tspan x="15" y="450">   </tspan><tspan fill="#5b7a1f">:</tspan><tspan fill="#7a5d00">x</tspan><tspan fill="#b35c00">0OO000KKKKKO</tspan><tspan fill="#7a5d00">k</tspan><tspan fill="#b35c00">000000NWWXX</tspan><tspan fill="#5b7a1f">;.&apos;</tspan><tspan fill="#7a5d00">d</tspan><tspan fill="#b35c00">WWWWWNO0KK0000KKK0KKKKK00OO</tspan><tspan fill="#7a5d00">d</tspan>
+<tspan x="15" y="470">  </tspan><tspan fill="#5b7a1f">.;</tspan><tspan fill="#7a5d00">o</tspan><tspan fill="#b35c00">OOO00000KKK0</tspan><tspan fill="#7a5d00">x</tspan><tspan fill="#b35c00">000000XWWWX</tspan><tspan fill="#5b7a1f">&apos;&apos;.</tspan><tspan fill="#b35c00">0WWWWWW000000000KK000KK00OO</tspan><tspan fill="#7a5d00">k</tspan><tspan fill="#b35c00">O</tspan><tspan>l</tspan>
+<tspan x="15" y="490">  </tspan><tspan fill="#7a5d00">oo</tspan><tspan>l</tspan><tspan fill="#7a5d00">x</tspan><tspan fill="#b35c00">OOOO0000000</tspan><tspan fill="#7a5d00">k</tspan><tspan fill="#b35c00">000000XWWW</tspan><tspan fill="#7a5d00">c</tspan><tspan fill="#5b7a1f">...</tspan><tspan fill="#7a5d00">c</tspan><tspan fill="#b35c00">NNWWWW000000000000000000O00O</tspan><tspan fill="#7a5d00">k</tspan><tspan fill="#5b7a1f">.</tspan>
+<tspan x="15" y="510"> </tspan><tspan fill="#5b7a1f">:</tspan><tspan fill="#7a5d00">coodkkk</tspan><tspan fill="#b35c00">OO0000000</tspan><tspan fill="#7a5d00">k</tspan><tspan fill="#b35c00">00000XWWN</tspan><tspan fill="#5b7a1f">....,</tspan><tspan fill="#b35c00">WNNWWWO000OO0O00000O000O</tspan><tspan fill="#7a5d00">k</tspan><tspan fill="#b35c00">0O</tspan><tspan fill="#7a5d00">kxo</tspan>
+</text>
+<text fill="#1f2430">
+<tspan x="629.8" y="30">simon@ho -----------------------------------------</tspan>
+<tspan x="629.8" y="50" class="cc">. </tspan><tspan class="key">OS: </tspan><tspan class="cc">...........................</tspan><tspan class="value">Windows 11, Linux</tspan>
+<tspan x="629.8" y="70" class="cc">. </tspan><tspan class="key">Uptime: </tspan><tspan class="cc">.............</tspan><tspan class="value">34 years, 6 months, 15 days</tspan>
+<tspan x="629.8" y="90" class="cc">. </tspan><tspan class="key">Host: </tspan><tspan class="cc">............................</tspan><tspan class="value">Morgan Stanley</tspan>
+<tspan x="629.8" y="110" class="cc">. </tspan><tspan class="key">Kernel: </tspan><tspan class="cc">......................</tspan><tspan class="value">Software Developer</tspan>
+<tspan x="629.8" y="130" class="cc">. </tspan><tspan class="key">IDE: </tspan><tspan class="cc">..............</tspan><tspan class="value">VSCode 1.151.1, neovim 0.13.0</tspan>
+<tspan x="629.8" y="170" class="cc">. </tspan><tspan class="key">Languages.Programming: </tspan><tspan class="cc">...........</tspan><tspan class="value">C++, C, Python</tspan>
+<tspan x="629.8" y="190" class="cc">. </tspan><tspan class="key">Languages.Computer: </tspan><tspan class="cc">...........</tspan><tspan class="value">JSON, YAML, LaTeX</tspan>
+<tspan x="629.8" y="210" class="cc">. </tspan><tspan class="key">Languages.Real: </tspan><tspan class="cc">.................</tspan><tspan class="value">English, French</tspan>
+<tspan x="629.8" y="250" class="cc">. </tspan><tspan class="key">Hobbies.Software: </tspan><tspan class="cc">. </tspan><tspan class="value">Omarchy, neovim, vibe coding</tspan>
+<tspan x="629.8" y="270" class="cc">. </tspan><tspan class="key">Hobbies.Hardware: </tspan><tspan class="cc">........</tspan><tspan class="value">Raspberry Pi tinkering</tspan>
+<tspan x="629.8" y="310">- Contact ----------------------------------------</tspan>
+<tspan x="629.8" y="330" class="cc">. </tspan><tspan class="key">Email.Personal: </tspan><tspan class="cc">...........</tspan><tspan class="value">simon.dk.ho@gmail.com</tspan>
+<tspan x="629.8" y="350" class="cc">. </tspan><tspan class="key">Email.Work: </tspan><tspan class="cc">.........</tspan><tspan class="value">Simon.Ho1@morganstanley.com</tspan>
+<tspan x="629.8" y="370" class="cc">. </tspan><tspan class="key">LinkedIn: </tspan><tspan class="cc">.............................</tspan><tspan class="value">simondkho</tspan>
+<tspan x="629.8" y="410">- GitHub Stats -----------------------------------</tspan>
+<tspan x="629.8" y="430" class="cc">. </tspan><tspan class="key">Repos: </tspan><tspan class="cc">.....................</tspan><tspan class="value">24 (Contributed: 26)</tspan>
+<tspan x="629.8" y="450" class="cc">. </tspan><tspan class="key">Stars: </tspan><tspan class="cc">........................................</tspan><tspan class="value">7</tspan>
+<tspan x="629.8" y="470" class="cc">. </tspan><tspan class="key">Commits: </tspan><tspan class="cc">.....................................</tspan><tspan class="value">98</tspan>
+<tspan x="629.8" y="490" class="cc">. </tspan><tspan class="key">Followers: </tspan><tspan class="cc">....................................</tspan><tspan class="value">3</tspan>
+<tspan x="629.8" y="510" class="cc">. </tspan><tspan class="key">Lines changed: </tspan><tspan class="cc">.................</tspan><tspan class="addColor">+83437</tspan><tspan class="cc"> / </tspan><tspan class="delColor">-106642</tspan>
+</text>
+</svg>
