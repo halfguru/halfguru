@@ -3,16 +3,27 @@ name = "halfguru"
 version = "0.1.0"
 edition = "2024"
 license = "MIT"
+description = "Generates a neofetch-style SVG GitHub stats card for a profile README"
+repository = "https://github.com/halfguru/halfguru"
+readme = "README.md"
+rust-version = "1.85"
+keywords = ["github", "profile", "svg", "stats", "readme"]
+categories = ["command-line-utilities"]
 
 [dependencies]
 anyhow = "1.0"
-futures = "0.3"
-jiff = "0.2"
+clap = { version = "4.5", features = ["derive"] }
+jiff = "1.1"
 reqwest = { version = "0.13", features = ["json"] }
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
-tokio = { version = "1.51", features = ["full"] }
-toml = "1.1"
+tokio = { version = "1.55", features = ["macros", "rt-multi-thread", "time"] }
+toml = "1.2"
 
 [dev-dependencies]
 tempfile = "3.27"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true

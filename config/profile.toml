@@ -2,14 +2,14 @@ name = "simon@ho"
 birthday = "1992-06-14"
 github_username = "halfguru"
 github_user_agent = "halfguru-stats"
-ascii_file = "config/ascii.txt"
+ascii_file = "ascii.txt"
 theme = "ayu"
 
 [system]
-os = "Windows 10, Linux"
+os = "Windows 11, Linux"
 host = "Morgan Stanley"
 kernel = "Software Developer"
-ide = "VSCode 1.106.3, neovim 0.11.5"
+ide = "VSCode 1.151.1, neovim 0.13.0"
 
 [languages]
 programming = "C++, C, Python"
