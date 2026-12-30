@@ -24,6 +24,7 @@ jobs:
     timeout-minutes: 20
     permissions:
       contents: write
+      pull-requests: write
 
     steps:
       - name: Checkout repository
@@ -61,7 +62,9 @@ jobs:
 
       - name: Open PR with Updated SVGs
         env:
-          GH_TOKEN: ${{ secrets.PAT_TOKEN }}
+          # PAT_TOKEN has contents access but cannot create pull requests, so
+          # use the job's GITHUB_TOKEN for the gh commands.
+          GH_TOKEN: ${{ github.token }}
         run: |
           git add dark_mode.svg light_mode.svg
           if git diff --cached --quiet; then
